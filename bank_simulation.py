@@ -58,7 +58,7 @@ class account(bank):
             print(f"Withdrw succesful . balence = {self._balence}")
         else:
              print("Insufficient balence .")
-
+ 
               
     def check_balence(self):
          print(f"Your current balence = {self._balence}")
@@ -128,10 +128,6 @@ def account_op():
         else:
             print("pin is no correct .try again..")
                 
-
-
-
-
 while True:
     bankMenu()
     ch = int(input("Enter your choice (1,2,3) : "))
@@ -147,3 +143,4 @@ while True:
          break
     else:
          print("Invaild choice . try again")
+  
