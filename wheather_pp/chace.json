@@ -1,7 +1,34 @@
 {
-    "manglore":{
-        "temprature":"20deg",
-        "humidity":"687",
-        "time":"12.64"
-}
+  "manglore": {
+    "temprature": "20deg",
+    "humidity": "687",
+    "time": "12.64"
+  },
+  "bengaluru": {
+    "observation_time": "05:19 PM",
+    "FeelsLikeC": "19",
+    "humidity": "75",
+    "temp_C": "19"
+  },
+  "delhi": {
+    "observation_time": "05:22 PM",
+    "FeelsLikeC": "18",
+    "humidity": "57",
+    "temp_C": "19",
+    "time": "23:19:59"
+  },
+  "hydrabad": {
+    "observation_time": "05:50 PM",
+    "FeelsLikeC": "7",
+    "humidity": "79",
+    "temp_C": "12",
+    "time": "23:20:18"
+  },
+  "hyderabad": {
+    "observation_time": "05:19 PM",
+    "FeelsLikeC": "20",
+    "humidity": "58",
+    "temp_C": "21",
+    "time": "23:44:50"
+  }
 }
